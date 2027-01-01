@@ -24,24 +24,6 @@ Your final decision will determine the fate of the rift
 
 *The features listed above are planned and may change during development*
 
-## Roadmap
-
-- [ ] Rebrand the original project as Object-9
-- [ ] Prepare the initial playable build
-- [ ] Create the first custom dungeon level
-- [ ] Add basic enemy encounters
-- [ ] Implement interactive objects
-- [ ] Add story events
-- [ ] Create the reactor level
-- [ ] Implement multiple endings
-
-## Tech Stack
-
-- **Language:** Java
-- **Framework:** libGDX
-- **Build system:** Gradle
-- **Base project:** Shattered Pixel Dungeon
-
 ## Installation
 
 Object-9 is currently in development
